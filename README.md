@@ -1,16 +1,25 @@
-## Hi there 👋
+# Oi, eu sou o Eduardo 👋
 
-<!--
-**EduardoLimadt/EduardoLimadt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Gestor de varejo e contador em formação, **migrando para a área de dados**.
+Aqui eu registro o meu caminho de estudos, do básico, sem pressa e sem atalho.
 
-Here are some ideas to get you started:
+## 🎯 Foco atual
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python e SQL para análise de dados
+- Excel, Power Query e Power BI
+- Subir meus exercícios e pequenos projetos aqui, de forma organizada
+
+## 🛠️ Ferramentas e nível
+
+| Ferramenta | Nível |
+|---|---|
+| Excel | Avançado |
+| Power Query | Iniciante |
+| Power BI | Iniciante |
+| Python | Iniciante |
+| SQL | Iniciante |
+| Git/GitHub | Iniciante |
+
+## 📂 Meus repositórios
+
+- [estudos-dados](https://github.com/EduardoLimadt/estudos-dados): exercícios de Python e SQL
